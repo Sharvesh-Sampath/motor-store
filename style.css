@@ -1,0 +1,129 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color:black;
+    color:white;
+    position:sticky;
+    top: 0;
+    padding:10px;
+}
+a{
+    color:white; text-decoration: none;
+}
+body{
+    background-color: white;
+}
+.item{
+    position: relative;
+    margin-top: 5px;
+    
+}
+.ss{
+ max-width: 100%;
+ height:100%;
+}
+.ll{
+    position: absolute;
+    top: 50px;
+    color:red;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card{
+    background-color: darkred;
+    width:270px;
+    margin: 10px;
+    border-radius: 15px;
+}
+.card-image{
+    background-color: white;
+    height: 170px;
+    margin-bottom: 15px;
+    background-size: cover;
+    border-radius: 15px 15px 0 0;
+}
+.car-1{
+    background-image: url('image/download\ \(2\).jpg');
+}
+.car-2{
+    background-image: url('image/ae116b9b28be954d2f09e60e730162a1.jpg');
+}
+.car-3{
+    background-image: url('image/front-left-side-47.webp');
+}
+.car-4{
+    background-image: url('image/m4-cs-exterior-right-front-three-quarter.webp');
+}
+.car-5{
+    background-image: url('image/images.jpg');
+}
+.car-6{
+    background-image: url('image/Audi_R8_131dc8710b.png');
+}
+.car-7{
+    background-image: url('image/ssss.jpg');
+}
+.car-8{
+    background-image: url('image/royal-enfield-select-model-british-racing-green-1668419802695.webp');
+}
+.car-9{
+    background-image: url('image/panigale-v4-right-front-three-quarter.webp');
+}
+.car-10{
+    background-image: url('image/front-left-side-47.avif');
+}
+.car-11{
+    background-image: url('image/420px-Pagani\,_GIMS_2019\,_Le_Grand-Saconnex_\(GIMS0023\).jpg');
+}
+.car-12{
+    background-image: url('image/kawasaki-ninja-zx10r-1-min-scaled-1-1024x800.jpg');
+}
+.car-13{
+    background-image: url('image/harleydavidson-iron-883-standard1677237126841.webp');
+}
+.car-14{
+    background-image: url('image/aprilia-rsv4-1100-factory-right-front-three-quarter1.webp');
+}
+.car-15{
+    background-image: url('image/390_price_1.webp');
+}
+.car-16{
+    background-image: url('image/11-2025-YZFR1S1L-DPBMC-US-11-YY-1.JPG.webp');
+}
+.card h2{
+    padding: 10px;
+}
+.card p{
+    padding: 10px;
+}
+.card a{
+    background-color: black;
+    color:white;
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    margin: 20px 50px;
+    text-decoration: none;
+}
+.card:hover{
+    background-color:black;
+    color :  white;
+    cursor: pointer;
+    transform: scale(1.03);
+    transition: all is ease;
+    box-shadow: 0px 5px 5px 5px purple;
+}
+.card a:hover{
+    background-color: darkred;
+}
+footer{
+    background-color:black;
+    color:white;
+    text-align: center;
+}
